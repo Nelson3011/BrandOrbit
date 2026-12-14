@@ -1,111 +1,90 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BrandOrbit | Digital Business Support untuk UMKM</title>
-<meta name="description" content="BrandOrbit membantu UMKM dan brand lokal pindah dari catatan manual ke keputusan berbasis data.">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<title>BrandOrbit | Digital Business Support</title>
+<meta name="description" content="Grow further, without building everything in-house.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#536176;--line:#e2e8f0;--teal:#0f766e;--orange:#f97316}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b1220;--card:#162033;--text:#f1f5f9;--muted:#a7b4c8;--line:#2a374d;--teal:#2dd4bf}}
+:root{color-scheme:light;--bg:#f7f8f6;--card:#fff;--text:#0e1a2b;--muted:#56647a;--line:#dfe4e2;--teal:#0f766e;--btn:#0e1a2b;--btntext:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b111c;--card:#131c2b;--text:#f2f4f3;--muted:#a5b1c2;--line:#273347;--teal:#4fd1c0;--btn:#f2f4f3;--btntext:#0e1a2b}}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font:400 16px/1.65 Poppins,system-ui,sans-serif;background:var(--bg);color:var(--text)}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding-top:18px;padding-bottom:18px}
-nav a{color:var(--text);text-decoration:none}
-nav b{margin-right:auto;font-size:1.2rem}
-b span{color:var(--teal)}
-h1{font-size:clamp(2rem,5.5vw,3.3rem);line-height:1.15;letter-spacing:-.02em;margin-bottom:18px}
-h2{font-size:1.7rem;line-height:1.3;margin-bottom:12px}
-h3{font-size:1.05rem}
-p{color:var(--muted)}
-section{padding-top:56px;padding-bottom:16px}
-.two{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:center}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.btn{display:inline-block;margin-top:22px;padding:12px 22px;border-radius:99px;background:var(--orange);color:#0f172a;font-weight:600;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:20px}
-th,td{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-td{color:var(--muted)}
-th:last-child,td:last-child{color:var(--teal);font-weight:600}
-.bars{display:flex;gap:10px;align-items:flex-end;height:130px;margin:16px 0 8px}
-.bars i{flex:1;background:var(--teal);border-radius:6px 6px 0 0}
-.bars i:last-child{background:var(--orange)}
-footer{padding:40px 0 24px;font-size:.85rem}
+body{font:400 16px/1.75 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+h1,h2,h3,.brand{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(2.3rem,6vw,3.8rem);margin-bottom:22px}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:16px}
+h3{font-size:1.2rem;margin-bottom:8px}
+p{color:var(--muted);max-width:60ch}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding-top:24px;padding-bottom:24px}
+nav a{color:var(--text);text-decoration:none;font-size:.92rem}
+.brand{margin-right:auto;font-size:1.4rem}
+section{padding-top:72px;padding-bottom:24px}
+.two{display:grid;gap:48px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:center}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin:32px 0 20px;padding:15px 28px;border-radius:8px;background:var(--btn);color:var(--btntext);font-weight:700;font-size:.95rem;text-decoration:none}
+.btn::before{content:"";width:9px;height:9px;border-radius:50%;background:#25d366}
+.note{font-size:.75rem;margin-top:12px}
+.bars{display:flex;gap:10px;align-items:flex-end;height:150px;margin-top:16px;border-bottom:1px solid var(--line)}
+.bars i{flex:1;background:var(--teal);border-radius:4px 4px 0 0}
+.soon{position:relative;margin-top:32px}
+.soon .grid{margin-top:0;filter:blur(2px);opacity:.75;user-select:none;pointer-events:none}
+.badge{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;padding:12px 34px;background:var(--card);border:1px solid var(--teal);border-radius:99px;font:600 1.5rem "Playfair Display",Georgia,serif}
+footer{padding-top:56px;padding-bottom:28px;font-size:.8rem}
 </style>
 </head>
 <body>
 <nav class="wrap">
-  <b>Brand<span>Orbit</span></b>
-  <a href="#digital">Digital Support</a>
-  <a href="#layanan">Layanan lain</a>
-  <a href="#tim">Tim</a>
-  <a href="#kontak">Kontak</a>
+  <span class="brand"><img src="logo.png" alt="" style="height:36px;vertical-align:middle;margin-right:10px">BrandOrbit</span>
+  <a href="#digital">Digital Business Support</a>
+  <a href="#more">Coming Soon</a>
+  <a href="#contact">Contact</a>
 </nav>
 
 <main>
 <section class="wrap two">
   <div>
-    <h1>Dari catatan manual ke keputusan berbasis data</h1>
-    <p>BrandOrbit membantu UMKM, online seller, dan brand lokal memakai sistem digital tanpa harus membangun tim IT sendiri.</p>
-    <a class="btn wa" href="#kontak">Konsultasi via WhatsApp</a>
+    <h1>Grow further, without building everything in-house.</h1>
+    <p>BrandOrbit is your professional growth partner for SMEs, emerging brands, online sellers, home businesses and young entrepreneurs.</p>
+    <a class="btn wa" href="#contact">Consult via WhatsApp</a>
   </div>
   <div class="card">
-    <h3>Penjualan mingguan</h3>
+    <h3>Weekly sales</h3>
     <div class="bars" aria-hidden="true"><i style="height:35%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:60%"></i><i style="height:92%"></i></div>
-    <p>Ilustrasi dashboard: tren penjualan terlihat tanpa rekap manual.</p>
+    <p class="note">Dashboard illustration: see sales trends without manual recaps.</p>
   </div>
 </section>
 
 <section class="wrap" id="digital">
   <h2>Digital Business Support</h2>
-  <p>Layanan utama kami. Mulai dari kebutuhan yang paling mendesak.</p>
-  <table>
-    <tr><th>Masalah usaha</th><th>Solusi kami</th></tr>
-    <tr><td>Transaksi masih dicatat di buku</td><td>Implementasi POS</td></tr>
-    <tr><td>Stok sering selisih atau habis</td><td>Sistem inventory dan ERP sederhana</td></tr>
-    <tr><td>Data pelanggan tercecer</td><td>Implementasi CRM</td></tr>
-    <tr><td>Sulit membaca performa usaha</td><td>Dashboard, analisis penjualan, dan forecasting</td></tr>
-    <tr><td>Penjualan online belum optimal</td><td>Optimasi marketplace dan tools digital marketing</td></tr>
-    <tr><td>Alur kerja serba manual</td><td>Digitalisasi proses bisnis</td></tr>
-  </table>
-</section>
-
-<section class="wrap" id="layanan">
-  <h2>Layanan pendukung pertumbuhan</h2>
+  <p>We help your business move from manual work to data-driven decisions, with practical digital systems that fit your size and stage.</p>
   <div class="grid">
-    <div class="card"><h3>Opportunity Access</h3><p>Info hibah, kompetisi, inkubator, mentorship, dan business matching.</p></div>
-    <div class="card"><h3>Market Access</h3><p>Pameran, bazaar, pop-up market, dan kolaborasi brand.</p></div>
-    <div class="card"><h3>Talent Enablement</h3><p>Pencarian admin, event crew, content creator, dan sales.</p></div>
-    <div class="card"><h3>Sewa Perlengkapan</h3><p>Meja, display rack, lighting, dan signage, harian atau per event.</p></div>
+    <div class="card"><h3>Streamline operations</h3><p>Point of sale, inventory and basic ERP, so daily work runs in one orderly flow.</p></div>
+    <div class="card"><h3>Understand your business</h3><p>Customer management, dashboards, sales analytics and forecasting for clearer decisions.</p></div>
+    <div class="card"><h3>Expand online</h3><p>Marketplace optimization and digital marketing tools to reach more customers.</p></div>
   </div>
 </section>
 
-<section class="wrap">
-  <h2>Pilihan membership</h2>
-  <p>Tersedia juga layanan per proyek sesuai kebutuhan.</p>
-  <div class="grid">
-    <div class="card"><h3>Access</h3><p>Database peluang, akses komunitas, dan konsultasi dasar.</p></div>
-    <div class="card" style="border:2px solid var(--teal)"><h3>Growth</h3><p>Pendampingan digitalisasi, reporting, marketing, dan analytics.</p></div>
-    <div class="card"><h3>Activation</h3><p>Dukungan event, akses perlengkapan, dan benefit pameran.</p></div>
+<section class="wrap" id="more">
+  <h2>More ways to grow</h2>
+  <div class="soon">
+    <div class="grid" aria-hidden="true">
+      <div class="card"><h3>Opportunity Access</h3><p>Competitions, grants, incubators, mentorship and business matching.</p></div>
+      <div class="card"><h3>Market Access</h3><p>Exhibitions, bazaars, pop-ups and collaborative brand activations.</p></div>
+      <div class="card"><h3>Talent Enablement</h3><p>Sourcing and screening for admin, event, content and sales roles.</p></div>
+      <div class="card"><h3>Activation Equipment Rental</h3><p>Tables, display racks, lighting and signage for your events.</p></div>
+    </div>
+    <div class="badge">Coming Soon</div>
   </div>
 </section>
 
-<section class="wrap" id="tim">
-  <h2>Tim kami</h2>
-  <div class="grid">
-    <div class="card"><h3>Nelson Anyoto</h3><p>CEO: strategi, kemitraan, dan penjualan</p></div>
-    <div class="card"><h3>Richard</h3><p>CFO: keuangan, anggaran, dan pelaporan</p></div>
-    <div class="card"><h3>Gallent</h3><p>CTO: teknologi, otomasi, dan sistem digital</p></div>
-  </div>
-</section>
-
-<section class="wrap" id="kontak">
-  <h2>Grow further, without building everything in-house.</h2>
-  <p>Ceritakan kendala usahamu, kami bantu tentukan langkah pertamanya.</p>
-  <a class="btn wa" href="#kontak">Chat di WhatsApp</a>
+<section class="wrap" id="contact">
+  <h2>Let’s talk about your business</h2>
+  <p>Tell us where you’re stuck, and we’ll help you find the first step.</p>
+  <a class="btn wa" href="#contact">Consult via WhatsApp</a>
 </section>
 </main>
 <footer class="wrap"><p>© 2026 BrandOrbit</p></footer>
@@ -114,7 +93,7 @@ footer{padding:40px 0 24px;font-size:.85rem}
 const WA = "6285706466064";
 if (/^\d+$/.test(WA)) {
   document.querySelectorAll(".wa").forEach(a => {
-    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("Halo BrandOrbit, saya mau konsultasi.");
+    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("Hello BrandOrbit, I would like a consultation.");
   });
 }
 </script>
